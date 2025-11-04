@@ -1,6 +1,6 @@
-# PDF Analysis API
+# Document Q&A Agent with Advanced AI Tools
 
-AI-powered PDF analysis service using LangChain and Google Gemini. This API extracts text from PDF files and provides comprehensive analysis including summary, conclusion, future scope, and percentage analysis.
+A sophisticated document analysis system using **Google Gemini 2.0 Flash**, **Google Embeddings**, **Pinecone Vector Database**, and **LangChain Agents** for intelligent document processing and Q&A.
 
 ## Features
 
